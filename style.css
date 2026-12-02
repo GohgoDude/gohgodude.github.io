@@ -1,0 +1,155 @@
+/* ===========================================================
+   EASY EDITS: change these colors and fonts to make it yours.
+   Everything below uses these variables.
+   =========================================================== */
+:root {
+  --bg: #efebe2;          /* page background */
+  --text: #3b221a;        /* main text */
+  --muted: #695808;       /* lighter text (dates, tags) */
+  --accent: #afa533;      /* buttons, links, headshot frame */ 
+  --accent-soft: #cedbfe; /* light tint behind headshot and cards */
+  --pop: #580200;         /* small highlight color */
+
+  --font-heading: "Bricolage Grotesque", sans-serif;
+  --font-body: "Public Sans", sans-serif;
+}
+
+/* ---------- Basics ---------- */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.15;
+  margin: 0 0 0.5rem;
+}
+h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); font-weight: 800; }
+h2 { font-size: 2rem; font-weight: 700; }
+h3 { font-size: 1.25rem; font-weight: 700; }
+
+a { color: var(--accent); }
+a:focus-visible, .button:focus-visible {
+  outline: 3px solid var(--pop);
+  outline-offset: 3px;
+}
+
+main, .nav, footer {
+  width: min(100% - 2.5rem, 62rem);
+  margin-inline: auto;
+}
+
+/* ---------- Navigation ---------- */
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 1.25rem 0;
+}
+.nav-name {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--text);
+  text-decoration: none;
+}
+.nav nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+.nav nav a { color: var(--text); text-decoration: none; font-weight: 600; }
+.nav nav a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--pop); }
+
+/* ---------- Intro + headshot ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 3rem;
+  padding: 3rem 0 4rem;
+}
+.hero-text p { max-width: 34rem; margin: 1rem 0 1.75rem; }
+
+/* The headshot box: any photo you add is cropped to fit this arch shape.
+   Want a plain square? Delete the border-radius line. Want a circle? Use 50%. */
+.headshot {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  max-width: 21rem;
+  justify-self: center;
+  background: var(--accent-soft);
+  border: 4px solid var(--accent);
+  border-radius: 999px 999px 1.5rem 1.5rem;
+  overflow: hidden;
+}
+.headshot img { width: 100%; height: 100%; object-fit: cover; object-position: 30% center; display: block; }
+
+/* ---------- Buttons ---------- */
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.button:hover { background: var(--text); }
+
+/* ---------- Sections ---------- */
+section { padding: 2.5rem 0; }
+section + section { border-top: 2px solid var(--accent-soft); }
+.hero + section { border-top: 2px solid var(--accent-soft); }
+h2 { margin-bottom: 1.5rem; }
+
+/* ---------- Education ---------- */
+.entry { margin-bottom: 2rem; }
+.entry-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 1rem;
+}
+.dates { color: var(--muted); font-size: 0.95rem; }
+.sub { margin: 0 0 0.5rem; font-weight: 600; }
+.entry ul { margin: 0; padding-left: 1.25rem; }
+
+/* ---------- Projects ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background: var(--accent-soft);
+  border-left: 5px solid var(--pop);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.card p { margin: 0 0 0.75rem; }
+.card .tags { color: var(--muted); font-size: 0.9rem; margin-top: auto; }
+.card a { font-weight: 600; }
+
+/* ---------- Contact ---------- */
+.links { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; }
+.links a { font-weight: 600; }
+
+/* ---------- Footer ---------- */
+footer { padding: 2rem 0 3rem; color: var(--muted); font-size: 0.9rem; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 700px) {
+  .hero { grid-template-columns: 1fr; padding-top: 1.5rem; }
+  .headshot { order: -1; max-width: 15rem; }
+}

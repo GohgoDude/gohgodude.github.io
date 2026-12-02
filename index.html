@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: the text shown in the browser tab -->
+  <title>Your Name | Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a class="nav-name" href="#top">Goher Ali Syed</a> <!-- EDIT -->
+    <nav>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ INTRO + HEADSHOT ============ -->
+    <section class="hero">
+      <div class="hero-text">
+        <!-- EDIT: your name and a short intro (2-3 sentences) -->
+        <h1>Hi, I'm Goher Ali.</h1>
+        <p>I am studying Computer Science at Concordia University in Montreal, Canada.
+           I like making automation tools and using them in my hobbies like biking and livestreaming.
+           I'm looking to gain experience with AI / Data / Software Engineering.</p>
+        <a class="button" href="#contact">Stalk me</a>
+      </div>
+
+      <!-- EDIT: replace images/headshot.svg with your own photo.
+           1. Save your photo in the images folder (e.g. images/me.jpg)
+           2. Change the src below to "images/me.jpg"
+           3. Update the alt text to describe your photo -->
+      <div class="headshot">
+        <img src="images/headshot.jpg" alt="why you looking at this">
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education">
+      <h2>Education</h2>
+
+      <!-- Copy this whole <article> block to add another school -->
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Concordia University</h3> <!-- EDIT: school -->
+          <span class="dates">September 2024 – Present</span> <!-- EDIT: dates -->
+        </div>
+        <p class="sub">Bachelor of Computer Science</p> <!-- EDIT: degree -->
+        <ul>
+          <!-- EDIT: courses, awards, clubs (add or delete <li> lines) -->
+          <li>Competitive Programming, AI, OOP, Data Structures and Algorithms</li>
+          <li>Member of Girls Who Code McGill</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Dawson College</h3>
+          <span class="dates">2019 – 2022</span>
+        </div>
+        <p class="sub">Pure and Applied Science</p>
+        <ul>
+          <li>I survived COVID-19 and Zoom lectures.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+
+        <!-- Copy this whole <article> block to add another project -->
+        <article class="card">
+          <h3>AI Sales Agent</h3> <!-- EDIT -->
+          <p>I built a sales agent that skims Outlook inboxes, finds and alerts relevant sales mail to the team.</p>
+          <p class="tags">Microsoft Graph API, Qwen 3.5:9b, Node.js, Python</p> <!-- EDIT: tools used -->
+          <a href="https://github.com/">Private repo...</a> <!-- EDIT: link -->
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ RESUME ============ -->
+    <section id="resume">
+      <h2>Resume</h2>
+      <p>Download PDF</p>
+      <!-- EDIT: put your resume in this folder as resume.pdf (or change the filename here) -->
+      <a class="button" href="resume.pdf" download>Download</a>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+      <h2>Contact me</h2>
+      <p>Have an opportunity or just want to say hi? My inbox is open.</p>
+      <ul class="links">
+        <!-- EDIT: your email and profile links. Delete any you don't want. -->
+        <li><a href="mailto:gsyed2020@gmail.com">gmail2020@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/goher-ali-syed/">LinkedIn</a></li>
+        <li><a href="https://github.com/gohgodude">GitHub</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Goher Ali Syed</p> <!-- EDIT: name -->
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
